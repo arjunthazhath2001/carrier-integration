@@ -1,0 +1,14 @@
+# Third-party packages
+node_modules/
+
+# TypeScript build output
+dist/
+
+# Real credentials — never commit this
+.env
+
+# Test coverage reports
+coverage/
+
+# Claude Code local config — not relevant to the project
+.claude/

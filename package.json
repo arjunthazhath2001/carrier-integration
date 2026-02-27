@@ -1,0 +1,28 @@
+{
+  "name": "carrier-integration",
+  "version": "1.0.0",
+  "description": "Extensible carrier integration service for logistics platforms",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/cli/index.ts",
+    "build": "tsc",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": ["logistics", "shipping", "ups", "carrier"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@vitest/coverage-v8": "^2.1.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
